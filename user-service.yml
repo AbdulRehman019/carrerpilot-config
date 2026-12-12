@@ -5,6 +5,17 @@ spring:
   application:
     name: user-service
 
+  datasource:
+    url: jdbc:postgresql://localhost:5432/careerpilot_user_db
+    username: postgres
+    password: 1234
+    driver-class-name: org.postgresql.Driver # Or com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
   data:
     redis:
       host: localhost
